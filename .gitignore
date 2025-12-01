@@ -1,0 +1,17 @@
+# 依赖目录
+node_modules/
+
+# 编辑器配置目录
+.idea/
+.vscode/
+
+# 系统文件
+.DS_Store
+
+# 环境变量文件（非常重要！）
+.env
+.env.local
+.env*.local
+
+# 日志文件
+*.log
